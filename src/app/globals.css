@@ -49,6 +49,15 @@
 }
 
 :root {
+  --priority-high:    oklch(0.577 0.245 27.325);
+  --priority-medium:  oklch(0.75  0.17  55);
+  --priority-low:     oklch(0.65  0.15  145);
+  --streak-fire:      oklch(0.75  0.20  55);
+  --streak-milestone: oklch(0.75  0.20  280);
+  --streak-broken:    oklch(0.55  0.03  0);
+  --due-warning:      oklch(0.70  0.14  55);
+  --due-overdue:      var(--destructive);
+
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
